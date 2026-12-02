@@ -1,0 +1,18 @@
+/* 
+
+the app build process gives this a unique class 
+name and scopes it to only apply to modules that 
+import input
+
+*/
+.footerStyle {
+	margin-top: 4rem;
+	background-color: yellow;
+	padding: 1rem;
+
+	h1,
+	p {
+		font-size: 1rem;
+		color: navy;
+	}
+}
