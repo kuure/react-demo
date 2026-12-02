@@ -44,6 +44,7 @@ The folder contents look like this:
 ```sh
 .gitignore
 index.html
+md/
 package.json
 public/
 src/
@@ -60,6 +61,9 @@ files and folders
 running the development and deployment processes, and tells NPM what
 software is needed to run this app
 
+`md/` is a folder that holds a markdown file, that is read into the
+`<Home>` component.
+
 `public/` is where images, favicons, or other publicly readable files
 should go.
 
@@ -69,7 +73,7 @@ should go.
 
 ## How To Run This App
 
-Assuming you are in a terminal inside the root directory of `simple-demo`
+Assuming you are in a terminal inside the root directory of `react-demo`
 and have Node installed, type this at your prompt:
 
 `npm install`
@@ -119,4 +123,11 @@ Then it selects the `root` element by its ID in the HTML file, invokes
 StrictMode, then runs the code from `App.jsx`.
 
 Finally inside of `App.jsx` we see the code that is actually unique to
-our project and just setup and configuration.
+our project and not just setup and configuration.
+
+`App.jsx` references a number of other files in the `src/` directory,
+including `routes.jsx` to define the navigation, site-wide CSS in
+`index.css`, and various components and their corresponding locally-scoped
+CSS in the other `.jsx` and corresponding `.module.css` files.
+
+
