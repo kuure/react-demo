@@ -6,13 +6,13 @@ import NotFound from './NotFound.jsx';
 // this is looped and parsed to define the routes
 export const routes = [
 	{
-		path: '/',
+		path: '/react-demo/',
 		element: <Home />,
 		label: 'Home',
 		end: true,
 	},
 	{
-		path: '/about',
+		path: '/react-demo/about',
 		element: <About />,
 		label: 'About',
 	},

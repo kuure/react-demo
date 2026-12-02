@@ -1,8 +1,8 @@
-const page = import.meta.glob('/md/hello.md');
+import Markdown from 'react-markdown';
+import content from '/md/hello.md?raw';
 
 function Home() {
-	console.log(Object.values(page));
-	return <h1>Home Page</h1>;
+	return <Markdown>{content}</Markdown>;
 }
 
 export default Home;

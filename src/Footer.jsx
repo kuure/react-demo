@@ -1,6 +1,5 @@
 // this function has a value passed to it
-function Footer({greeting}) {
-
+function Footer({ greeting }) {
 	// automatically puts the year in the footer
 
 	return (
@@ -9,6 +8,6 @@ function Footer({greeting}) {
 			<p>{greeting}</p>
 			<p>©{new Date().getFullYear()}</p>
 		</footer>
-	)
+	);
 }
-export default Footer
+export default Footer;
