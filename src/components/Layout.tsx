@@ -13,9 +13,7 @@ export function Layout() {
 					GitHub
 				</a>
 			</header>
-			<aside className="sidebar">
-				<Nav />
-			</aside>
+			<Nav />
 			<main className="main">
 				<Outlet />
 			</main>

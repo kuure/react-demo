@@ -9,6 +9,7 @@ type Props = {
 export function Callout({ type = 'info', title, children }: Props) {
 	return (
 		<aside className={`callout callout-${type}`}>
+			<h1>CALLOUT</h1>
 			{title && <strong className="callout-title">{title}</strong>}
 			<div>{children}</div>
 		</aside>
